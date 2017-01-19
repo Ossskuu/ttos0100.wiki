@@ -1,1 +1,18 @@
-Welcome to the ttos0100 wiki!
+TTOS0100 Kurssin harjoitustyö HT0
+
+Tämä on harjoitustyön etusivu
+
+
+
+# XXXX-palvelun vaatimusmäärittely
+
+
+![](http://pix.iemoji.com/images/emoji/apple/ios-9/256/relieved-face.png)
+
+
+### Tiedot
+
+* Oskari Laulainen - K2348
+* Github & Slack: ossskuu
+* Versionumero X.Y.Z
+* [Linkki vaatimusmäärittelyyn](Vaatimusmäärittely)
