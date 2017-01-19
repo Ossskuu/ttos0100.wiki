@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](https://www.google.fi/search?q=emoji&biw=1680&bih=944&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjnqaOyt87RAhUBDCwKHTWhB3EQ_AUIBigB#imgrc=v_U4kvRWfNYO5M%3A)
+![](http://pix.iemoji.com/images/emoji/apple/ios-9/256/relieved-face.png)
 
 
 ### Tiedot
