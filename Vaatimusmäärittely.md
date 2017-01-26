@@ -50,10 +50,23 @@ Koulutushaaran johtaja
 #### Oskari Laulainen  
 Tekee opinnäytetyön  
 22v  
+opiskelee tietotekniikkainsinööriksi  
 #### Karo Saharinen  
 Koulutusalavastaava  
 ~35v  
 tietotekniikkainsinööri  
+
+#### Ville Halminen  
+Arvioi Oskarin opinnäyte työn  
+23v  
+opiskelee tietotekniikkainsinööriksi
+
+#### Ari Rantala  
+Ohjaava opettaja 1  
+Auttaa edistymään työssä ja lopulta arvioi  
+~45v  
+Opettaa ohjelmointia eri kielillä  
+
 ## Sidosryhmäkuva (Stakeholder map)
 
 
