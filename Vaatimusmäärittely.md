@@ -34,7 +34,7 @@
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-### Sidosryhmät
+### Sidosryhmät  
 #### Opiskelija  
 - Tekee opinnäytetyön
 #### Vertaisopiskelija/vertaisarvioija  
@@ -46,12 +46,11 @@
 #### Koulutusalavastaava  
 - Koulutushaaran johtaja
 
-### Profiilikuvaukset
-#### Oskari Laulainen
+### Profiilikuvaukset  
+#### Oskari Laulainen  
 - Tekee opinnäytetyön
 - 22v 
-- Opiskelee tietotekniikkainsinööriksi
-#### Karo Saharinen
+#### Karo Saharinen  
 - Koulutusalavastaava
 - ~35v
 - tietotekniikkainsinööri
