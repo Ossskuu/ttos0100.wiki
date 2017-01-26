@@ -36,7 +36,7 @@
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 ### Sidosryhmät  
 #### Opiskelija  
-- Tekee opinnäytetyön  
+Tekee opinnäytetyön  
 #### Vertaisopiskelija/vertaisarvioija  
 - Arvioi opiskelijan opinnäytetyötä vertaisena  
 #### Ohjaava opettaja 1  
