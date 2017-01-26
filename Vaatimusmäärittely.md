@@ -5,7 +5,6 @@
 
 * [Asiakastarina]()
 * [Sidosryhmät ja profiilikuvaukset]()
-### Profiilikuvaukset
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
@@ -36,17 +35,16 @@
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 ### Sidosryhmät
-#### Opiskelija
+#### Opiskelija  
 - Tekee opinnäytetyön
-#### Vertaisopiskelija/vertaisarvioija
+#### Vertaisopiskelija/vertaisarvioija  
 - Arvioi opiskelijan opinnäytetyötä vertaisena.
-#### Ohjaava opettaja 1
+#### Ohjaava opettaja 1  
 - Auttaa työn tekemisessä ja arvioi sitä
-#### Ohjaava opettaja 2
+#### Ohjaava opettaja 2  
 - Antaa oman arvionsa työstä
-#### Koulutusalavastaava
+#### Koulutusalavastaava  
 - Koulutushaaran johtaja
-####  
 
 ### Profiilikuvaukset
 #### Oskari Laulainen
