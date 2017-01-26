@@ -36,24 +36,24 @@
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 ### Sidosryhmät  
 #### Opiskelija  
-- Tekee opinnäytetyön
+- Tekee opinnäytetyön  
 #### Vertaisopiskelija/vertaisarvioija  
-- Arvioi opiskelijan opinnäytetyötä vertaisena.
+- Arvioi opiskelijan opinnäytetyötä vertaisena  
 #### Ohjaava opettaja 1  
-- Auttaa työn tekemisessä ja arvioi sitä
+- Auttaa työn tekemisessä ja arvioi sitä  
 #### Ohjaava opettaja 2  
-- Antaa oman arvionsa työstä
+- Antaa oman arvionsa työstä  
 #### Koulutusalavastaava  
-- Koulutushaaran johtaja
+- Koulutushaaran johtaja  
 
 ### Profiilikuvaukset  
 #### Oskari Laulainen  
-- Tekee opinnäytetyön
-- 22v 
+- Tekee opinnäytetyön  
+- 22v  
 #### Karo Saharinen  
-- Koulutusalavastaava
-- ~35v
-- tietotekniikkainsinööri
+- Koulutusalavastaava  
+- ~35v  
+- tietotekniikkainsinööri  
 ## Sidosryhmäkuva (Stakeholder map)
 
 
