@@ -70,7 +70,7 @@ Opettaa ohjelmointia eri kielillä
 ## Sidosryhmäkuva (Stakeholder map)
 
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![](http://i.imgur.com/32VpsMf.png)
 
 ## Asiakaspolku (Customer Journey)
 
