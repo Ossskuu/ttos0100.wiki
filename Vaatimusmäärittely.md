@@ -67,6 +67,9 @@ Auttaa edistymään työssä ja lopulta arvioi
 ~45v  
 Opettaa ohjelmointia eri kielillä  
 
+#### Ohjaava opettaja 2  
+?  
+
 ## Sidosryhmäkuva (Stakeholder map)
 
 
