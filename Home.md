@@ -17,3 +17,4 @@ Tämä on harjoitustyön etusivu
 * Versionumero X.Y.Z
 * [Linkki vaatimusmäärittelyyn](Vaatimusmäärittely)
 * [Opinnäytetyön raportointiohje](http://oppimateriaalit.jamk.fi/raportointiohje/)
+* [AMK arviointikriteerit](http://student.labranet.jamk.fi/~sahka/ont/feedback_generator_amk.php)
