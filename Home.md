@@ -16,3 +16,4 @@ Tämä on harjoitustyön etusivu
 * Github & Slack: ossskuu
 * Versionumero X.Y.Z
 * [Linkki vaatimusmäärittelyyn](Vaatimusmäärittely)
+* [Opinnäytetyön raportointiohje](http://oppimateriaalit.jamk.fi/raportointiohje/)
