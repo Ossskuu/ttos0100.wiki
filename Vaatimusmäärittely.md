@@ -34,7 +34,7 @@
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-### Sidosryhmät  
+## Sidosryhmät    
 #### Opiskelija  
 Tekee opinnäytetyön  
 #### Vertaisopiskelija/vertaisarvioija  
