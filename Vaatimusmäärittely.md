@@ -44,9 +44,9 @@ Auttaa työn tekemisessä ja arvioi sitä
 #### Ohjaava opettaja 2  
 Antaa oman arvionsa työstä  
 #### Koulutusalavastaava  
-Koulutushaaran johtaja  
+Koulutushaaran johtaja    
 
-### Profiilikuvaukset  
+## Profiilikuvaukset  
 #### Oskari Laulainen  
 Tekee opinnäytetyön  
 22v  
