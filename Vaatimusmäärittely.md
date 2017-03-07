@@ -22,13 +22,20 @@
 
 
 ### Palvelukuvaus
+Jyväskylän ammattikorkeakoulusta valmistuvat opiskelijat tekevät jokainen oman opinnäytetyön. Opinnäytetyön  arviointiprosessille ei ole tähän mennessä mitään sovellusta tai ohjelmaa, vaan se tehdään täysin manuaalisesti.    
 
+Tavoitteena on saada aikaan sovellus tai ohjelma, jolla työ voidaan arvioida, jotta opinnäytetöitä olisi helpompi arvioida, sekä opinnäytetöistä saatuja arvosanoja on helpompi arkistoida ja silmäillä.    
+
+Sovelluksen ominaisuuksia:  
+* pystyä tallentamaan opinnäytetyöhön osallistujat (opiskelija, 2 ohjaavaa opettajaa, vertaisarvioija ja toimeksiantaja)  
+* lähettää sekä vastaanottaa opinnäytetyön kommentteja sekä korjattuja versioita  
+* laskea saatujen arvioiden mukaan painotettu keskiarvo
 
 ### Vaatimusmäärittelytyön tilaaja
-
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
-
+Minä (Oskari Laulainen)
 
 ## Asiakastarina
 
@@ -81,14 +88,13 @@ Opettaa ohjelmointia eri kielillä
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Helppokäyttöisyys | Käytettävyys | Arvioijat | 
-| GENREQ002 | Käytännöllisyys ja selkeys | Käytettävyys |  | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| 01 | Helppokäyttöisyys ja selkeys | 
+| 02 | Käytännöllisyys ja toimivuus | 
+| 03 | Turvallisuus ja vakaus | 
+| 04 | Tietojen tallennus luotettavasti | 
+| 05 | Muut ominaisuudet | 
 
 
 
@@ -102,7 +108,7 @@ Opettaa ohjelmointia eri kielillä
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+
 | REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
