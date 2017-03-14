@@ -1,4 +1,3 @@
-## Asiakastarina
 Opiskelija X on opiskelija, jonka opinnot ovat siinä vaiheessa, että hänen on aloitettava opinnäytetyön tekeminen. 
 Opiskelija saa tehtävänannon työnantajalta, jonka hän käyttää hyväksytettävänä koulutusvastaavalla. Koulutusvastaava 
 hyväksyy opiskelijan työn aiheen ja määrää työlle kaksi ohjaajaa.  
