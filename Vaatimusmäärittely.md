@@ -49,41 +49,18 @@ on annettu, laskee työkalu painotetun keskiarvon opinnäytetyölle, jonka jälk
 arvioidaan. Lopuksi pidetään palaveri opiskelijan kanssa, jossa myönnetään lopullinen arvosana työstä.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-## Sidosryhmät    
-#### Opiskelija  
-Tekee opinnäytetyön  
-#### Vertaisopiskelija/vertaisarvioija  
-Arvioi opiskelijan opinnäytetyötä vertaisena  
-#### Ohjaava opettaja 1  
-Auttaa työn tekemisessä ja arvioi sitä  
-#### Ohjaava opettaja 2  
-Antaa oman arvionsa työstä  
-#### Koulutusalavastaava  
-Koulutushaaran johtaja    
-
-## Profiilikuvaukset  
-#### Oskari Laulainen  
-Tekee opinnäytetyön  
-22v  
-opiskelee tietotekniikkainsinööriksi  
-#### Karo Saharinen  
-Koulutusalavastaava  
-~35v  
-tietotekniikkainsinööri  
-
-#### Ville Halminen  
-Arvioi Oskarin opinnäyte työn  
-23v  
-opiskelee tietotekniikkainsinööriksi
-
-#### Ari Rantala  
-Ohjaava opettaja 1  
-Auttaa edistymään työssä ja lopulta arvioi  
-~45v  
-Opettaa ohjelmointia eri kielillä  
-
-#### Ohjaava opettaja 2  
-?  
+Opinnäytetyön arviointityökalua mahdollisesti käyttävät
+* opiskelijat, joilla opinnäytetyön on ajankohtainen
+- Profiili 1  
+- Profiili 2  
+* vertaisarvioijat, jotka antavat oman arvionsa  
+- Profiili 3  
+* ohjaajat, jotka ohjaavat opinnäytetyötä  
+- Profiili 4  
+* toimeksiantaja, jolle työ mahdollisesti tehdään  
+- Profiili 5  
+* mahdolliset hakkerit, jotka yrittävät estää palvelun toimintaa  
+- Profiili 6  
 
 ## Sidosryhmäkuva (Stakeholder map)
 
