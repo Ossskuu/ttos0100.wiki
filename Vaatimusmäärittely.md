@@ -99,7 +99,7 @@ Opettaa ohjelmointia eri kielillä
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | 01 | Helppokäyttöisyys ja selkeys | 
 | 02 | Käytännöllisyys ja toimivuus | 
 | 03 | Turvallisuus ja vakaus | 
@@ -109,9 +109,7 @@ Opettaa ohjelmointia eri kielillä
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
-
-
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+### Käyttötapaus 1 - Opinnäytetyön lisääminen arviointityökaluun
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
