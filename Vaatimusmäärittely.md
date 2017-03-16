@@ -75,39 +75,43 @@ Opinnäytetyön arviointityökalua mahdollisesti käyttävät
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| FR01 | Käyttöliittymä on helppo ja selkeä | 
-| FR02 | Sivusto on käytännöllinen ja se toimii | 
-| FR03 | Sivusto on turvallinen eikä kaatuile | 
-| FR04 | Tietojen tallennus on luotettavaa | 
+| FR01 |  | 
+| FR02 |  | 
+| FR03 |  | 
+| FR04 | Tietojen tallennuksen onnistumisesta tultava kuittaus | 
 | FR05 | Tulee pystyä kirjautumaan opiskelijatunnuksilla | 
-| FR06 | Kielinä suomi, englanti ja ruotsi |
-| FR07 |  |
-| FR08 |  |
-| FR09 |  |
-| FR10 |  |
+| FR06 | Tietoja lisätessä/muokatessa tulee näytölle kuittaus |
+| FR07 | Palvelu on avoinna kello 06-24, aikaa varattu päivittämiselle |
+| FR08 | Jos kirjautumistiedot kirjoitetaan 3 kertaa väärin seuraa tunnin IP-ban |
+| FR09 | Järjestelmästä tulee voida hakea tietoa opiskelijanumeron perusteella |
+| FR10 | Tekstiviestivarmennus kirjauduttaessa väärinkäytön estämiseksi |
 
 FR = Functional Requirements
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|
-| NFR01 | Vaatimuksen kuvaus | 
-| NFR02 | Vaatimus? | 
-| NFR03 | Vaatimus? | 
-| NFR04 | Vaatimus? | 
-| NFR05 | Vaatimus? |  
-| NFR06 | Vaatimus? |  
-| NFR07 | Vaatimus? |  
-| NFR08 | Vaatimus? |  
-| NFR09 | Vaatimus? |  
-| NFR10 | Vaatimus? |  
+| NFR01 | Palvelinkoneissa oltava riittävästi tehoa | 
+| NFR02 | Kielinä suomi, englanti ja ruotsi | 
+| NFR03 | Tietokannan tulee päivittyä reaaliajassa | 
+| NFR04 | Järjestelmää tulee voida käyttää yhtäaikaisesti satoja käyttäjiä | 
+| NFR05 | Toimii kaikilla selaimilla |  
 
 NFR = Non functional requirements
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| PR01 | Tietojen haun järjestelmästä tulee kestää enintään 3s | 
+| PR02 | Palvelu isännöidään korkeakoulun verkossa, esim LabraNet | 
+
+PR = Performance requirements
+
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| SR01 | Arvioinnin tietoja voi katsoa vain henkilöt, jotka ovat mukana siinä | 
+| SR02 | Yhteyden tulee olla salattu | 
+| SR03 | Yhteyden aikakatkaisu, jos liian kauan käyttämättä
+
+SR = Security requirements
 
 ## Yleiset käyttötapaukset (General Use Cases)
 ### Käyttötapaus 1 - Opinnäytetyön lisääminen arviointityökaluun
@@ -147,8 +151,6 @@ NFR = Non functional requirements
 # Palvelun/ohjelmiston arkkitehtuuri 
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
