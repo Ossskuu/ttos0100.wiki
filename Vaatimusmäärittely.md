@@ -75,9 +75,9 @@ Opinnäytetyön arviointityökalua mahdollisesti käyttävät
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| FR01 |  | 
-| FR02 |  | 
-| FR03 |  | 
+| FR01 | Täytyy pystyä näkemään ketkä ovat arvioineet työn | 
+| FR02 | Arviointia tulee pystyä kommentoimaan | 
+| FR03 | Opinnäytetyön tila on oltava nähtävillä palvelussa | 
 | FR04 | Tietojen tallennuksen onnistumisesta tultava kuittaus | 
 | FR05 | Tulee pystyä kirjautumaan opiskelijatunnuksilla | 
 | FR06 | Tietoja lisätessä/muokatessa tulee näytölle kuittaus |
