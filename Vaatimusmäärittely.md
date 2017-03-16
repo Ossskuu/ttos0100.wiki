@@ -71,76 +71,46 @@ Opinnäytetyön arviointityökalua mahdollisesti käyttävät
 
 ![](http://i.imgur.com/O8ThEL4.png)
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
+## Palveluun liittyvät vaatimukset
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
-| 01 | Helppokäyttöisyys ja selkeys | 
-| 02 | Käytännöllisyys ja toimivuus | 
-| 03 | Turvallisuus ja vakaus | 
-| 04 | Tietojen tallennus luotettavasti | 
-| 05 | Muut ominaisuudet | 
+| FR01 | Käyttöliittymä on helppo ja selkeä | 
+| FR02 | Sivusto on käytännöllinen ja se toimii | 
+| FR03 | Sivusto on turvallinen eikä kaatuile | 
+| FR04 | Tietojen tallennus on luotettavaa | 
+| FR05 | Tulee pystyä kirjautumaan opiskelijatunnuksilla | 
+| FR06 | Kielinä suomi, englanti ja ruotsi |
+| FR07 |  |
+| FR08 |  |
+| FR09 |  |
+| FR10 |  |
 
+FR = Functional Requirements
 
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:|
+| NFR01 | Vaatimuksen kuvaus | 
+| NFR02 | Vaatimus? | 
+| NFR03 | Vaatimus? | 
+| NFR04 | Vaatimus? | 
+| NFR05 | Vaatimus? |  
+| NFR06 | Vaatimus? |  
+| NFR07 | Vaatimus? |  
+| NFR08 | Vaatimus? |  
+| NFR09 | Vaatimus? |  
+| NFR10 | Vaatimus? |  
+
+NFR = Non functional requirements
+
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
 
 ## Yleiset käyttötapaukset (General Use Cases)
 ### Käyttötapaus 1 - Opinnäytetyön lisääminen arviointityökaluun
-
-
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
-## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-
-
-### Suorituskyky? (Performance)
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-
-### Luotettavuus?
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-
-
-### Tietoturva?
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-
-### Käytettävyys
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
