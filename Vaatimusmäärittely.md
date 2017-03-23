@@ -51,7 +51,7 @@ arvioidaan. Lopuksi pidetään palaveri opiskelijan kanssa, jossa myönnetään 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 Opinnäytetyön arviointityökalua mahdollisesti käyttävät
 * opiskelijat, joilla opinnäytetyön on ajankohtainen
--- Profiili 1  
+** Profiili 1  
 - Profiili 2  
 * vertaisarvioijat, jotka antavat oman arvionsa  
 - Profiili 3  
