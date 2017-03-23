@@ -54,13 +54,13 @@ Opinnäytetyön arviointityökalua mahdollisesti käyttävät
   * Profiili 1  
   * Profiili 2  
 * vertaisarvioijat, jotka antavat oman arvionsa  
-- Profiili 3  
+  * Profiili 3  
 * ohjaajat, jotka ohjaavat opinnäytetyötä  
-- Profiili 4  
+  * Profiili 4  
 * toimeksiantaja, jolle työ mahdollisesti tehdään  
-- Profiili 5  
+  * Profiili 5  
 * mahdolliset hakkerit, jotka yrittävät estää palvelun toimintaa  
-- Profiili 6  
+  * Profiili 6  
 
 ## Sidosryhmäkuva (Stakeholder map)
 
