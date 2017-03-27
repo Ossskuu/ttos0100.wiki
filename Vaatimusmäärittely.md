@@ -128,7 +128,7 @@ SR = Security requirements
 
 | Ominaisuus | Prioriteetti | Kuvaus |
 | :-: | :-: | :-: |
-| Kirjautuminen toimii | Erittäin tärkeä | Kirjautumisen on toimittava määrätyllä tavalla |
+| Toimiva sisäänkirjautuminen | Erittäin tärkeä | Kirjautumisen on toimittava määrätyllä tavalla |
 | Arvioinnin suorittaminen | Tärkeä | Arvioinnin suorittaminen toimii tietyllä tavalla | 
 | Työn lataaminen järjestelmään | Tärkeä | Tulee tukea eri tiedostomuotoja |
 
