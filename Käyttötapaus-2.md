@@ -1,0 +1,33 @@
+# Käyttötapaus 2 - Työn lataaminen järjestelmään
+Opinnäytetyön tietyissä vaiheissa työssä käytetyt tiedot on ladattava järjestelmään, joten tähän tarvitaan oma työkalunsa.
+Tämän helpottaa työn arvioimista.
+
+#### Laatija: Oskari Laulainen
+
+### Käyttäjäroolit
+| Rooli | Oikeudet |
+|:-:|:-:|
+| Käyttäjä | RW |
+| Tietokanta | RW |
+| Admin | RWX |
+
+### Käyttötapauksen kuvaus
+- Opiskelija kirjautuu järjestelmään
+- Opiskelija menee sivulle, jossa työt ladataan
+- Opiskelija valitsee tiedostot, jotka haluaa ladata
+- Opiskelija saa kuittauksen latauksen onnistumisesta
+- Muut opinnäytetyöhön kuuluvat saavat ilmoituksen uusista tiedostoista
+
+### Poikkeukset
+#### Poikkeus 1
+- Tiedoston lataaminen järjestelmään epäonnistuu syystä X
+
+#### Poikkeus 2
+- Hakkeri tai ulkopuolinen henkilö pääsee toisen opiskelijan tunnuksilla järjestelmään  
+ja lataa sinne kuulumatonta sisältöä
+
+#### Poikkeus 3
+- Yhteys katkeaa ladattaessa tiedostoa
+
+#### Poikkeus 4
+- Tiedoston koko on liian suuri järjestelmään, jonka vuoksi lataus ei onnistu
