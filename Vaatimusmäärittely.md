@@ -116,6 +116,9 @@ SR = Security requirements
 ## Yleiset käyttötapaukset (General Use Cases)
 ### Käyttötapaus 1 - Opinnäytetyön lisääminen arviointityökaluun
 
+## TouchPoint-kuva
+![](https://github.com/Ossskuu/ttos0100/blob/master/kuva2.PNG)
+
 
 ## Palvelu MockUp-prototyyppi
 ### Koko MockUp nähtävissä osoitteessa:  
