@@ -114,7 +114,12 @@ PR = Performance requirements
 SR = Security requirements
 
 ## Yleiset käyttötapaukset (General Use Cases)
-### Käyttötapaus 1 - Opinnäytetyön lisääminen arviointityökaluun
+| Käyttötapaus | Lyhyt kuvaus |
+|:-:|:-:|
+| KT1 | Käyttäjätilin akvitoiminen |
+| KT2 | - |
+
+
 
 ## TouchPoint-kuva
 ![](https://github.com/Ossskuu/ttos0100/blob/master/kuva2.PNG)
@@ -129,7 +134,6 @@ https://ninjamock.com/s/JWLGL
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-
 | Ominaisuus | Prioriteetti | Kuvaus |
 | :-: | :-: | :-: |
 | Toimiva sisäänkirjautuminen | Erittäin tärkeä | Kirjautumisen on toimittava määrätyllä tavalla |
@@ -137,21 +141,13 @@ https://ninjamock.com/s/JWLGL
 | Työn lataaminen järjestelmään | Tärkeä | Tulee tukea eri tiedostomuotoja |
 
 
-
-
 ## Julkaisun suunnitelma
 
-| Aika + Ominaisuuus | Prioriteetti |
+| Aika + Ominaisuus | Prioriteetti |
 |:-:|:-:|
 | 15.8.2017 [Ominaisuus 1] | Tärkeä |
 | 29.8.2017 [Ominaisuus 2] | Tärkeä |
 | 18.9.2017 [Ominaisuus 3] | Tärkeä |
-
-
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
 
 
 # Testauksen vaatimukset (Testing requirements)
