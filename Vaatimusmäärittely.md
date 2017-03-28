@@ -118,7 +118,7 @@ SR = Security requirements
 
 
 ## Palvelu MockUp-prototyyppi
-https://ninjamock.com/Designer/Workplace/6923541/Page1
+https://ninjamock.com/s/JWLGL
 
 ![](https://github.com/Ossskuu/ttos0100/blob/master/kuva.PNG)
 
