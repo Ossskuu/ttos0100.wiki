@@ -118,6 +118,7 @@ SR = Security requirements
 
 
 ## Palvelu MockUp-prototyyppi
+### Koko MockUp nähtävissä osoitteessa:  
 https://ninjamock.com/s/JWLGL
 
 ![](https://github.com/Ossskuu/ttos0100/blob/master/kuva.PNG)
