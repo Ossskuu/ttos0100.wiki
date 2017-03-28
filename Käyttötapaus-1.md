@@ -6,7 +6,7 @@
 |:-:|:-:|
 | Käyttäjä | RW |
 | Tietokanta | RW |
-| Käyttäjä | RWX |
+| Admin | RWX |
 
 ### Käyttötapauksen kuvaus
 - Käyttäjä kirjautuu ensimmäisen kerran järjestelmään
