@@ -28,5 +28,12 @@
 |7| Mene takaisin arviointityökaluun | Tili on aktivoitu |
 
 ### Testin tulos (PASS/FAIL)
-|  |  | 
+| ID | PASS/FAIL | 
 |:-:|:-:|
+| 1 | PASS |
+| 2 | PASS |
+| 3 | PASS |
+| 4 | FAIL |
+| 5 | PASS |
+| 6 | PASS |
+| 7 | PASS |
