@@ -117,7 +117,7 @@ SR = Security requirements
 | Käyttötapaus | Lyhyt kuvaus |
 |:-:|:-:|
 | KT1 | Käyttäjätilin akvitoiminen |
-| KT2 | - |
+| KT2 | Työn lataaminen järjestelmään |
 
 
 
