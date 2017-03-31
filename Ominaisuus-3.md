@@ -7,18 +7,6 @@ Opinnäytetyö ja sen osat tulee olla ladattavissa järjestelmään tarvittaviss
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 [Käyttötapaus 2](https://github.com/Ossskuu/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-2)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-
-
-### Mahdolliset käyttäjätarinat (User Storys)
-
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
-
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
 ![](https://github.com/Ossskuu/ttos0100/blob/master/kuva3.PNG)
@@ -36,8 +24,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
+* Tiedostoja tulee pystyä lataamaan eri tiedostomuodoissa
+* Tiedoston koko ei saa olla liian suuri
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
@@ -53,6 +41,10 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ###  Aikataulu
 
-| Status | |
+| Status | PASS/FAIL |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Tiedoston saa ladattua järjestelmään | PASS |
+| Liian suuri tiedosto ei mene järjestelmään | PASS |
+| Tukee eri tiedostomuotoja | PASS |
+
+
