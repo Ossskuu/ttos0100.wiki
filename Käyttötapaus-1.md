@@ -15,8 +15,8 @@
 | Admin | RWX |
 
 ### Esitiedot/ehdot
- *
- * 
+ * Käyttäjä on kirjautunut järjestelmään ensimmäisen kerran
+ * Käyttäjän täytyy aktivoida tilinsä voidakseen jatkaa
 
 ### Käyttötapauksen kuvaus
 - Käyttäjä kirjautuu ensimmäisen kerran järjestelmään
