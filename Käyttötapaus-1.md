@@ -1,5 +1,7 @@
 # Käyttötapaus 1 - Käyttäjätilin aktivoiminen
 #### Laatija: Oskari Laulainen
+ * 20.3.2017 versio 0.1
+ * Asiakastietojen käsittely
 
 ### Käyttäjäroolit
 | Rooli | Oikeudet |
@@ -8,6 +10,10 @@
 | Tietokanta | RW |
 | Admin | RWX |
 
+### Esitiedot/ehdot
+ *
+ * 
+
 ### Käyttötapauksen kuvaus
 - Käyttäjä kirjautuu ensimmäisen kerran järjestelmään
 - Käyttäjälle lähetetään sähköpostiin linkki
@@ -15,15 +21,24 @@
 - Käyttäjä klikkaa sähköpostiviestissä olevaa linkkiä
 - Käyttäjätili aktivoituu ja järjestelmä on käyttäjälle käytettävissä
 
+
 ### Poikkeukset
 #### Poikkeus 1
 Käyttäjän sähköpostiin saama linkki on voimassa vain 24 tuntia sähköpostin lähetyksestä,  
 jos hän ei klikkaa linkkiä siihen mennessä menee se vanhaksi, ja järjestelmästä on  
 käytävä noutamassa uusi linkki
 
-### Lopputulos ja käyttötiheys
+### Lopputulos
 Käyttäjä saa varmennettua henkillöllisyytensä järjestelmään, ja pystyy täten käyttämään  
 järjestelmää luotettavasti.    
 
+### Käyttötiheys
 Toimintoa käytetään toivottavasti vain kerta/oppilas, arvioilta noin 10krt/päivä  
 ja 3000krt/vuosi
+
+
+# Lähde
+
+Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
+
+Kiitokset alkuperäisen tekijöille!
