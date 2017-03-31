@@ -14,7 +14,7 @@
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
+* [Testaus ja laadunvarmistus](https://github.com/Ossskuu/ttos0100/wiki/Testaaminen:-Tunnuksen-aktivoiminen)
 * [Lähteet]()
 
 ## Johdatus
