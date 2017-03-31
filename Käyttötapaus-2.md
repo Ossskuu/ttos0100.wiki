@@ -17,8 +17,8 @@ Tämän helpottaa työn arvioimista.
 | Admin | RWX |
 
 ### Esitiedot/ehdot
- *
- * 
+ * Käyttäjä on kirjautunut järjestelmään, hänen täytyy saada valmis työnsä ladattua arvioitavaksi
+ * Löydyttävä erillinen sivu, jolla voi ladata järjestelmään tiedostoja
 
 ### Käyttötapauksen kuvaus
 - Opiskelija kirjautuu järjestelmään
