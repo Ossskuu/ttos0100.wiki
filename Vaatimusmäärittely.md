@@ -15,7 +15,7 @@
 * [Touchpoint-kuva](Vaatimusmäärittely#touchpoint-kuva)
 * [Julkaisun suunnitelma](Vaatimusmäärittely#julkaisun-suunnitelma)
 * [Testaus ja laadunvarmistus](https://github.com/Ossskuu/ttos0100/wiki/Testaaminen:-Tunnuksen-aktivoiminen)
-* [Lähteet]()
+* [Lähteet](Vaatimusmäärittely#l%C3%A4hteet)
 
 ## Johdatus
 
@@ -151,7 +151,7 @@ https://ninjamock.com/s/JWLGL
 
 
 ## Lähteet
-* [](http://jamk-it.github.io/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/)
+* [jamk-it.github.io](http://jamk-it.github.io/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/)
 
 
 
