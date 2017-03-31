@@ -1,4 +1,8 @@
 # Käyttötapaus 1 - Käyttäjätilin aktivoiminen
+
+## Kuva
+![]()
+
 #### Laatija: Oskari Laulainen
  * 20.3.2017 versio 0.1
  * Asiakastietojen käsittely
