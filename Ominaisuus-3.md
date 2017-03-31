@@ -5,6 +5,7 @@ Opinnäytetyö ja sen osat tulee olla ladattavissa järjestelmään tarvittaviss
 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
+[Käyttötapaus 2](https://github.com/Ossskuu/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-2)
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
@@ -21,7 +22,6 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
 ![](https://github.com/Ossskuu/ttos0100/blob/master/kuva3.PNG)
-)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
