@@ -44,7 +44,7 @@ ja lataa sinne kuulumatonta sisältöä
 ### Lopputulos
 
 ### Käyttötiheys
-
+n. 5krt/opinnäytetyön tekijä, n. 10 000krt/vuosi
 
 # Lähde
 
