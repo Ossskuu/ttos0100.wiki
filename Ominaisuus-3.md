@@ -20,7 +20,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](![](https://github.com/Ossskuu/ttos0100/blob/master/kuva3.PNG)
+![](https://github.com/Ossskuu/ttos0100/blob/master/kuva3.PNG)
 )
 
 
