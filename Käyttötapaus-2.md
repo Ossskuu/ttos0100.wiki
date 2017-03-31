@@ -2,6 +2,9 @@
 Opinnäytetyön tietyissä vaiheissa työssä käytetyt tiedot on ladattava järjestelmään, joten tähän tarvitaan oma työkalunsa.
 Tämän helpottaa työn arvioimista.
 
+## Kuva
+![]()
+
 #### Laatija: Oskari Laulainen
  * Päiväys 20.3.2017
  * Järjestelmän ominaisuudet
