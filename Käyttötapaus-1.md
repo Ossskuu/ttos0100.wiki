@@ -1,7 +1,7 @@
 # Käyttötapaus 1 - Käyttäjätilin aktivoiminen
 
 ## Kuva
-![]()
+![](https://github.com/Ossskuu/ttos0100/blob/master/kuva5.PNG)
 
 #### Laatija: Oskari Laulainen
  * 20.3.2017 versio 0.1
