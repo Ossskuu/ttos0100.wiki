@@ -42,6 +42,7 @@ ja lataa sinne kuulumatonta sisältöä
 - Tiedoston koko on liian suuri järjestelmään, jonka vuoksi lataus ei onnistu
 
 ### Lopputulos
+Opiskelija saa opinnäytetyönsä ladattua järjestelmään ja se voidaan arvioida.
 
 ### Käyttötiheys
 n. 5krt/opinnäytetyön tekijä, n. 10 000krt/vuosi
