@@ -3,6 +3,8 @@ Opinnäytetyön tietyissä vaiheissa työssä käytetyt tiedot on ladattava jär
 Tämän helpottaa työn arvioimista.
 
 #### Laatija: Oskari Laulainen
+ * Päiväys 20.3.2017
+ * Järjestelmän ominaisuudet
 
 ### Käyttäjäroolit
 | Rooli | Oikeudet |
@@ -10,6 +12,10 @@ Tämän helpottaa työn arvioimista.
 | Käyttäjä | RW |
 | Tietokanta | RW |
 | Admin | RWX |
+
+### Esitiedot/ehdot
+ *
+ * 
 
 ### Käyttötapauksen kuvaus
 - Opiskelija kirjautuu järjestelmään
@@ -31,3 +37,14 @@ ja lataa sinne kuulumatonta sisältöä
 
 #### Poikkeus 4
 - Tiedoston koko on liian suuri järjestelmään, jonka vuoksi lataus ei onnistu
+
+### Lopputulos
+
+### Käyttötiheys
+
+
+# Lähde
+
+Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
+
+Kiitokset alkuperäisen tekijöille!
