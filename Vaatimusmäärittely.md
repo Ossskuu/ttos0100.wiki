@@ -150,7 +150,8 @@ https://ninjamock.com/s/JWLGL
 | 18.9.2017 [Ominaisuus 3](https://github.com/Ossskuu/ttos0100/wiki/Ominaisuus-3) | Tärkeä |
 
 
-
+## Lähteet
+* [](http://jamk-it.github.io/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/)
 
 
 
