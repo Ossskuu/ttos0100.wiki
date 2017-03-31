@@ -145,9 +145,9 @@ https://ninjamock.com/s/JWLGL
 
 | Aika + Ominaisuus | Prioriteetti |
 |:-:|:-:|
-| 15.8.2017 [Ominaisuus 1] | Tärkeä |
-| 29.8.2017 [Ominaisuus 2] | Tärkeä |
-| 18.9.2017 [Ominaisuus 3] | Tärkeä |
+| 15.8.2017 [Ominaisuus 1](https://github.com/Ossskuu/ttos0100/wiki/Ominaisuus-1) | Tärkeä |
+| 29.8.2017 [Ominaisuus 2](https://github.com/Ossskuu/ttos0100/wiki/Ominaisuus-2) | Tärkeä |
+| 18.9.2017 [Ominaisuus 3](https://github.com/Ossskuu/ttos0100/wiki/Ominaisuus-3) | Tärkeä |
 
 
 
