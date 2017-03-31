@@ -10,7 +10,7 @@
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
+* [Palvelu MockUp](https://ninjamock.com/s/JWLGL)
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
@@ -51,7 +51,7 @@ arvioidaan. Lopuksi pidetään palaveri opiskelijan kanssa, jossa myönnetään 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 Opinnäytetyön arviointityökalua mahdollisesti käyttävät
 * opiskelijat, joilla opinnäytetyön on ajankohtainen
-  * Profiili 1
+  * ![Profiili 1](https://github.com/Ossskuu/ttos0100/wiki/Profiili-1)
   * Profiili 2
 * vertaisarvioijat, jotka antavat oman arvionsa  
   * Profiili 3
