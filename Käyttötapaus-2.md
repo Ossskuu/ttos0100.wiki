@@ -3,7 +3,7 @@ Opinnäytetyön tietyissä vaiheissa työssä käytetyt tiedot on ladattava jär
 Tämän helpottaa työn arvioimista.
 
 ## Kuva
-![]()
+![](https://github.com/Ossskuu/ttos0100/blob/master/kuva4.PNG)
 
 #### Laatija: Oskari Laulainen
  * Päiväys 20.3.2017
