@@ -1,12 +1,25 @@
-# Testaus - Tunnusen aktivointi
+### Testitapaus ID  : TID1
+
+  * Testitapauksen suunnittelija: Oskari Laulainen
+  * Testitapauksen hyväksyjä: Oskari Laulainen
+  * Luontipvm : 23.03.2017
+
+### Päivityshistoria
+
+* versio 0.1 - 23.03.2017 - päivitetty - Oskari Laulainen
+
+
 ### Testitapauksen kuvaus:
-- Kirjaudutaan sisään koulun käyttäjätunnuksilla
-- Varmista, että ne ovat samat kuin tunnuksesi
-- Klikkaa linkkiä, joka generoituu sinulle kirjauduttuasi
-- Varmista, että se menee oikeaan sähköpostiosoitteeseen
-- Kirjaudu sähköpostiin
-- Klikkaa linkkiä
-- Meneekö linkki sivulle johon sen kuuluu
+Aktivoidaan ensimmäisen kirjautumisen yhteydessä tunnus, jotta saadaan varmuus, että sitä käyttää oikea henkilö
+
+### Lähde testille
+
+* [Käyttötapaus 1](https://github.com/Ossskuu/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+
+
+### Alkutilanne (Pre-state): 
+
+* Käyttäjä kirjautuu ensimmäisen kerran järjestelmään, jolloin hänen on aktivoitava tunnuksensa
 
 ### Testin tavoite
 - Saada varmuus että kirjautuminen toimii
@@ -17,23 +30,27 @@
 - Testata että muut eivät voi käyttää samaa linkkiä
 
 ### Testiaskeleet
-| ID | Testi | Odotettu tulos | 
-|:-:|:-:|:-:|
-|1| Kirjaudu väärillä tunnuksilla | Ei onnistu |
-|2| Jätä toinen kirjautumiskentistä tyhjäksi | Kirjautuminen ei onnistu | 
-|3| Kirjaudu sisään omilla tunnuksilla | Onnistuu |
-|4| Päivitä sivua useaan otteeseen | Lähettää silti vain yhden sähköpostin, jossa sama linkki |
-|5| Avaa lähetetty sähköposti | Sisältää linkin |
-|6| Klikkaa linkkiä | Linkki toimii |
-|7| Mene takaisin arviointityökaluun | Tili on aktivoitu |
+1. Kirjaudu väärillä tunnuksilla 
+2. Jätä toinen kirjautumiskentistä tyhjäksi  
+3. Kirjaudu sisään omilla tunnuksilla 
+4. Päivitä sivua useaan otteeseen 
+5. Avaa lähetetty sähköposti 
+6. Klikkaa linkkiä
+7. Mene takaisin arviointityökaluun
 
-### Testin tulos (PASS/FAIL)
-| ID | PASS/FAIL | 
-|:-:|:-:|
-| 1 | PASS |
-| 2 | PASS |
-| 3 | PASS |
-| 4 | FAIL |
-| 5 | PASS |
-| 6 | PASS |
-| 7 | PASS |
+### Askel ja odotettu tulos
+1. Ei onnistu
+2. Ei onnistu
+3. Pääsee sisään sivulle
+4. Ei lähetä useaa sähköpostia, vaan yhden
+5. Sähköposti on saapunut
+6. Linkki toimii
+7. Tili on aktivoitu
+
+### Testin lopputilanne (End-State)
+Käyttäjä saa aktivoitua käyttäjätunnuksensa ja voi alkaa käyttämään sivustoa
+
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
+
+* PASS: PASS
+* FAIL: 
