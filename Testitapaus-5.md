@@ -1,45 +1,45 @@
-### Testitapaus ID  : TCID1234
-
+### Testitapaus ID  : TID5
   * Testitapauksen suunnittelija: Oskari Laulainen
   * Testitapauksen hyväksyjä: Oskari Laulainen
-  * Luontipvm : 26.03.2017
+  * Luontipvm : 22.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.03.2017 - päivitetty - Oskari Laulainen
+* versio 0.1 - 22.03.2017 - päivitetty - Oskari Laulainen
 
 ### Testitapauksen kuvaus
 
-Kielen vaihtaminen järjestelmään
+Sivuston toimivuus eri selaimilla
 
 ### Lähde testille
 
-* Vaatimus NFR02
+* Vaatimus NFR05
 
 
 
 ### Alkutilanne (Pre-state): 
 
-* Käyttäjä tahtoo järjestelmän kielelle, jota hän puhuu
+* Käyttäjä tahtoo, että sivu toimii jokaisella selaimella
 
 ### Testiaskeleet (Test Steps)
-1. Kirjaudutaan järjestelmään
-2. Tarkistetaan onko kieli oikea
-3. Vaihdetaan haluttu kieli
-4. Onnistuiko vaihto
+1. Avataan eri selaimilla (Opera, Mozilla, IE, Edge, Chrome..)
+2. Tarkistetaan näkyykö sivusto samalla tavalla kaikilla selaimilla
+3. Käydään läpi kaikki sivut
+4. Kaatuuko sivu millään selaimella 
 
 Askel ja odotettu tulos
 
- 1.
- 2. 
- 3.
- 4. 
+ 1. Sivusto aukeaa joka selaimella
+ 2. Sivusto skaalautuu samalla tavalla joka selaimella
+ 3. Jokainen sivu toimii samallailla
+ 4. Sivusto ei kaadu 
+
 ### Huomioitava testin aikana
 
-* Kielivaihtoehdot tulevat  olla tarpeeksi laajat
+* Otettava huomioon myös harvinaisemmat selaimet
 
 ### Testin lopputilanne (End-State)
-Käyttäjä saa sivuston haluamalleen kielelle ja pystyy käyttämään sitä
+Käyttäjä saa sivuston toimimaan käyttämällään selaimella ja pystyy käyttämään sitä
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
