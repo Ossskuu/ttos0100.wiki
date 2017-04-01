@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TID4
 
   * Testitapauksen suunnittelija: Oskari Laulainen
   * Testitapauksen hyväksyjä: Oskari Laulainen
