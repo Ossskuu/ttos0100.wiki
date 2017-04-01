@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TID2
 
   * Testitapauksen suunnittelija: Oskari Laulainen
   * Testitapauksen hyväksyjä: Oskari Laulainen
@@ -30,10 +30,11 @@ Kielen vaihtaminen järjestelmään
 
 Askel ja odotettu tulos
 
- 1.
- 2. 
- 3.
- 4. 
+ 1. Kirjaudutaan järjestelmään --> päästään sisään
+ 2. Tarkistetaan onko kieli oikea --> vaihdetaan oikeaksi
+ 3. Vaihdetaan haluttu kieli --> toimii
+ 4. Onnistuiko vaihto --> onnistui
+
 ### Huomioitava testin aikana
 
 * Kielivaihtoehdot tulevat  olla tarpeeksi laajat
