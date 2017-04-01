@@ -2,44 +2,45 @@
 
   * Testitapauksen suunnittelija: Oskari Laulainen
   * Testitapauksen hyväksyjä: Oskari Laulainen
-  * Luontipvm : 26.03.2017
+  * Luontipvm : 29.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.03.2017 - päivitetty - Oskari Laulainen
+* versio 0.1 - 29.03.2017 - päivitetty - Oskari Laulainen
 
 ### Testitapauksen kuvaus
 
-Kielen vaihtaminen järjestelmään
+Arvioinnin suorittaminen
 
 ### Lähde testille
 
-* Vaatimus NFR02
+* [Ominaisuus2](https://github.com/Ossskuu/ttos0100/wiki/Ominaisuus-2)
 
 
 
 ### Alkutilanne (Pre-state): 
 
-* Käyttäjä tahtoo järjestelmän kielelle, jota hän puhuu
+* Käyttäjä tahtoo saada arvion työstään ja arvioijan tulee voida antaa se
 
 ### Testiaskeleet (Test Steps)
 1. Kirjaudutaan järjestelmään
-2. Tarkistetaan onko kieli oikea
-3. Vaihdetaan haluttu kieli
-4. Onnistuiko vaihto
+2. Valitaan henkilö jota halutaan arvioida
+3. Annetaan arvio työstä
+4. Onnistuiko arvionti
 
 Askel ja odotettu tulos
 
- 1.
- 2. 
- 3.
- 4. 
+ 1. Onnistuu
+ 2. Henkilö löytyy tietokannasta
+ 3. Arviointi onnistuu
+ 4. Arvio menee perille
+
 ### Huomioitava testin aikana
 
-* Kielivaihtoehdot tulevat  olla tarpeeksi laajat
+* Tulee voida arvioida vain oikeita henkilöitä
 
 ### Testin lopputilanne (End-State)
-Käyttäjä saa sivuston haluamalleen kielelle ja pystyy käyttämään sitä
+Käyttäjä saa arvion työstään, jotta se voidaan lähettää eteenpäin
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
